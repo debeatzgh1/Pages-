@@ -405,8 +405,8 @@
   position:fixed;
   bottom:24px;
   right:24px;
-  width:58px;
-  height:58px;
+  width:38px;
+  height:38px;
   border-radius:50%;
   background:linear-gradient(135deg,var(--dbz-accent),var(--dbz-blue));
   display:flex;
@@ -669,7 +669,7 @@ onclick="window.scrollTo({top:0,behavior:'smooth'})">
   <div class="dbz-modal-box">
 
     <div class="dbz-modal-head">
-      <strong>Live Preview Environment</strong>
+      <strong>Live Preview</strong>
 
       <div class="dbz-modal-actions">
         <button class="dbz-btn dbz-btn-secondary"
