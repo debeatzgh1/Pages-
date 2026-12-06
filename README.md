@@ -1,4 +1,132 @@
 
+<!-- Debeatzgh Slim Floating Top Banner -->
+<div id="debeatzgh-floating-banner" class="dbz-banner" role="region" aria-label="Debeatzgh Announcement">
+  <div class="dbz-banner-content">
+    <span class="dbz-badge">NEW</span>
+    <p class="dbz-text">
+      <strong>Debeatzgh Dev:</strong> Build faster with open-source Firebase Front-End Components.
+    </p>
+    <a 
+      href="https://debeatzgh1.github.io/debeatzgh/" 
+      target="_blank" 
+      rel="noopener noreferrer" 
+      class="dbz-cta-btn"
+    >
+      Explore Repo &rarr;
+    </a>
+  </div>
+  <button id="dbz-close-btn" class="dbz-close" aria-label="Close banner">&times;</button>
+</div>
+
+<style>
+  /* Palmstore-inspired slim floating bar */
+  .dbz-banner {
+    position: fixed;
+    top: 12px;
+    left: 50%;
+    transform: translateX(-50%);
+    width: calc(90% - 24px);
+    max-width: 760px;
+    height: 44px;
+    background: linear-gradient(90deg, #111827 0%, #1f2937 100%);
+    color: #ffffff;
+    border-radius: 999px;
+    box-shadow: 0 8px 20px rgba(0, 0, 0, 0.18);
+    border: 1px solid rgba(255, 255, 255, 0.12);
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    padding: 0 12px 0 16px;
+    z-index: 9999;
+    font-family: -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, sans-serif;
+    transition: opacity 0.25s ease, transform 0.25s ease;
+  }
+
+  .dbz-banner-content {
+    display: flex;
+    align-items: center;
+    gap: 10px;
+    overflow: hidden;
+    white-space: nowrap;
+  }
+
+  .dbz-badge {
+    background: #10b981;
+    color: #064e3b;
+    font-size: 10px;
+    font-weight: 800;
+    padding: 2px 7px;
+    border-radius: 999px;
+    letter-spacing: 0.5px;
+    flex-shrink: 0;
+  }
+
+  .dbz-text {
+    margin: 0;
+    font-size: 13px;
+    color: #f3f4f6;
+    overflow: hidden;
+    text-overflow: ellipsis;
+  }
+
+  .dbz-cta-btn {
+    background: #ffffff;
+    color: #111827;
+    text-decoration: none;
+    font-size: 12px;
+    font-weight: 700;
+    padding: 5px 12px;
+    border-radius: 999px;
+    flex-shrink: 0;
+    transition: background 0.2s ease, transform 0.15s ease;
+  }
+
+  .dbz-cta-btn:hover {
+    background: #10b981;
+    color: #ffffff;
+    transform: scale(1.03);
+  }
+
+  .dbz-close {
+    background: transparent;
+    border: none;
+    color: #9ca3af;
+    font-size: 18px;
+    line-height: 1;
+    cursor: pointer;
+    padding: 0 4px 0 8px;
+    flex-shrink: 0;
+  }
+
+  .dbz-close:hover {
+    color: #ffffff;
+  }
+
+  /* Mobile compact view */
+  @media (max-width: 600px) {
+    .dbz-banner {
+      top: 8px;
+      height: 30px;
+      padding: 0 10px 0 12px;
+    }
+    .dbz-text {
+      font-size: 12px;
+    }
+    .dbz-badge {
+      display: none;
+    }
+  }
+</style>
+
+<script>
+  document.getElementById('dbz-close-btn').addEventListener('click', function () {
+    const banner = document.getElementById('debeatzgh-floating-banner');
+    banner.style.opacity = '0';
+    banner.style.transform = 'translate(-50%, -16px)';
+    setTimeout(() => banner.remove(), 250);
+  });
+</script>
+
 
 
 <!-- =========================================================
